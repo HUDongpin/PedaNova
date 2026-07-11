@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="eaisTitle eaisDesc">
+  <title id="eaisTitle">EAIS logo</title>
+  <desc id="eaisDesc">A neon English language mark on a dark rounded square.</desc>
+  <defs>
+    <linearGradient id="eaisStroke" x1="29" x2="68" y1="70" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65D8FF" />
+      <stop offset="0.55" stop-color="#7E6DFF" />
+      <stop offset="1" stop-color="#F08BFF" />
+    </linearGradient>
+    <filter id="eaisGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="96" height="96" rx="22" fill="#050B1A" />
+  <path d="M67 28H34v40h34M36 49h25" fill="none" stroke="url(#eaisStroke)" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.4" filter="url(#eaisGlow)" />
+  <path d="M30 70c13-8 27-8 41 0" fill="none" stroke="#76F0B4" stroke-linecap="round" stroke-width="4.2" opacity="0.92" />
+  <circle cx="67" cy="28" r="5.5" fill="#F08BFF" />
+  <circle cx="67" cy="68" r="4.2" fill="#65D8FF" />
+  <circle cx="30" cy="70" r="4.1" fill="#9B7CFF" />
+</svg>

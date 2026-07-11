@@ -1,0 +1,257 @@
+{
+  "locale": "zh-Hant-HK",
+  "description": "PedaNova-approved Hong Kong Traditional Chinese terminology for education, edtech, AI, business, and government-style formal copy.",
+  "standardReferences": [
+    {
+      "name": "香港中文和英文法定語文定位",
+      "url": "https://www.info.gov.hk/gia/general/202305/03/P2023050300418p.htm"
+    },
+    {
+      "name": "公務員事務局法定語文事務部",
+      "url": "https://www.csb.gov.hk/tc_chi/aboutus/org/scsd/1470.html"
+    },
+    {
+      "name": "公務員事務局電子辭彙",
+      "url": "https://www.csb.gov.hk/hkgcsb/glossary/expnotec.html"
+    },
+    {
+      "name": "教育局中國語文教育補充指引",
+      "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/Suppl_guide_eng.pdf"
+    },
+    {
+      "name": "教育局小學中國語文課程學與教資源",
+      "url": "https://www.edb.gov.hk/sc/curriculum-development/kla/chi-edu/resources/primary/lang/curriculum-materials.html"
+    },
+    {
+      "name": "HKSCS-2016",
+      "url": "https://www.ogcio.gov.hk/en/our_work/business/tech_promotion/ccli/terms/doc/e_hkscs_2016.pdf"
+    }
+  ],
+  "approvedTerms": [
+    {
+      "term": "自適應學習",
+      "category": "education-technology",
+      "basis": "Approved adaptive-learning term for PedaNova Hong Kong Traditional Chinese copy."
+    },
+    {
+      "term": "自適應互動學習系統",
+      "category": "product-positioning",
+      "basis": "PedaNova product-family term for Hong Kong Traditional Chinese."
+    },
+    {
+      "term": "人工智能",
+      "category": "ai-education",
+      "basis": "Hong Kong formal Chinese commonly uses 人工智能."
+    },
+    {
+      "term": "應用程式",
+      "category": "technology",
+      "basis": "Hong Kong software terminology for applications."
+    },
+    {
+      "term": "應用程式開發",
+      "category": "technology",
+      "basis": "Hong Kong software terminology for application development."
+    },
+    {
+      "term": "學與教",
+      "category": "education",
+      "basis": "Hong Kong Education Bureau education context term."
+    },
+    {
+      "term": "學習分析",
+      "category": "education-technology",
+      "basis": "Approved learning analytics term for PedaNova Hong Kong Traditional Chinese copy."
+    },
+    {
+      "term": "校外培訓機構",
+      "category": "education-business",
+      "basis": "Formal education-business term retained for regional market clarity."
+    },
+    {
+      "term": "教育科技",
+      "category": "business",
+      "basis": "Hong Kong Traditional Chinese business term for edtech."
+    },
+    {
+      "term": "合作夥伴",
+      "category": "business",
+      "basis": "Hong Kong partnership term."
+    },
+    {
+      "term": "教育夥伴",
+      "category": "business",
+      "basis": "PedaNova partnership term in Hong Kong Traditional Chinese."
+    },
+    {
+      "term": "電郵",
+      "category": "contact",
+      "basis": "Common Hong Kong contact-form label."
+    },
+    {
+      "term": "電子郵箱",
+      "category": "contact",
+      "basis": "Allowed formal email wording when the context calls for a full noun phrase."
+    },
+    {
+      "term": "軟件",
+      "category": "technology",
+      "basis": "Hong Kong technology terminology."
+    },
+    {
+      "term": "數碼化",
+      "category": "technology-business",
+      "basis": "Hong Kong public-facing term for digitization."
+    },
+    {
+      "term": "影片",
+      "category": "media",
+      "basis": "Hong Kong public-facing term for video content."
+    },
+    {
+      "term": "電腦科學",
+      "category": "education-technology",
+      "basis": "Hong Kong education and technology context term."
+    },
+    {
+      "term": "數據科學家",
+      "category": "technology",
+      "basis": "Approved Hong Kong Traditional Chinese term for data scientist."
+    },
+    {
+      "term": "教師端",
+      "category": "product-interface",
+      "basis": "Approved user-facing product term for the teacher-side interface."
+    },
+    {
+      "term": "掌握度",
+      "category": "learning-assessment",
+      "basis": "Approved term for mastery level in learner analytics."
+    },
+    {
+      "term": "干預",
+      "category": "learning-support",
+      "basis": "Approved education and analytics term for intervention."
+    },
+    {
+      "term": "概念驗證",
+      "category": "product",
+      "basis": "Approved business/product term for proof of concept."
+    },
+    {
+      "term": "概念可視化",
+      "category": "education-technology",
+      "basis": "Approved term for concept visualization."
+    },
+    {
+      "term": "即時反饋",
+      "category": "education-technology",
+      "basis": "Approved term for instant feedback."
+    },
+    {
+      "term": "錯題回顧",
+      "category": "learning-assessment",
+      "basis": "Approved term for mistake review."
+    },
+    {
+      "term": "遊戲化",
+      "category": "education-technology",
+      "basis": "Approved Traditional Chinese term for gamification."
+    },
+    {
+      "term": "多學科",
+      "category": "education",
+      "basis": "Approved term for multi-subject expansion."
+    },
+    {
+      "term": "職業培訓",
+      "category": "education-business",
+      "basis": "Approved term for professional training contexts."
+    },
+    {
+      "term": "形成性反饋",
+      "category": "education",
+      "basis": "Approved education term for formative feedback."
+    },
+    {
+      "term": "探究式學習",
+      "category": "education",
+      "basis": "Approved education term for inquiry-based learning."
+    },
+    {
+      "term": "課程知識模型",
+      "category": "education-technology",
+      "basis": "Approved GAIS engine layer term."
+    },
+    {
+      "term": "自適應推薦引擎",
+      "category": "education-technology",
+      "basis": "Approved GAIS engine layer term."
+    },
+    {
+      "term": "學習活動",
+      "category": "education-technology",
+      "basis": "Approved learner data/activity term."
+    },
+    {
+      "term": "進度追蹤",
+      "category": "learning-assessment",
+      "basis": "Approved product term for progress tracking."
+    },
+    {
+      "term": "學習者",
+      "category": "education",
+      "basis": "Approved inclusive term for learners."
+    },
+    {
+      "term": "天使投資人",
+      "category": "business",
+      "basis": "Approved fundraising term."
+    },
+    {
+      "term": "教師培訓",
+      "category": "education-business",
+      "basis": "Approved service term."
+    },
+    {
+      "term": "用戶反饋",
+      "category": "product",
+      "basis": "Approved product-development term."
+    },
+    {
+      "term": "商業模式",
+      "category": "business",
+      "basis": "Approved business term."
+    },
+    {
+      "term": "免費增值",
+      "category": "business",
+      "basis": "Approved business-model term for freemium."
+    },
+    {
+      "term": "平台體系",
+      "category": "product-positioning",
+      "basis": "Approved product-family term."
+    },
+    {
+      "term": "產品家族",
+      "category": "product-positioning",
+      "basis": "Approved product-family term."
+    },
+    {
+      "term": "核心引擎",
+      "category": "product-positioning",
+      "basis": "Approved product architecture term."
+    },
+    {
+      "term": "聯絡",
+      "category": "contact",
+      "basis": "Hong Kong business Chinese contact-action term."
+    },
+    {
+      "term": "訊息",
+      "category": "contact",
+      "basis": "Contact-form message term in current PedaNova UI context."
+    }
+  ]
+}

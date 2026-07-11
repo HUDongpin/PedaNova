@@ -1,0 +1,201 @@
+{
+  "locale": "zh-Hans-CN",
+  "description": "PedaNova-approved Chinese terminology for mainland China education, edtech, AI, and business contexts.",
+  "standardReferences": [
+    {
+      "name": "中华人民共和国国家通用语言文字法",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620290.html"
+    },
+    {
+      "name": "通用规范汉字表",
+      "url": "https://www.gov.cn/gongbao/content/2013/content_2481095.htm"
+    },
+    {
+      "name": "第一批异形词整理表",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/t20100115_75687.html"
+    },
+    {
+      "name": "GB/T 15834-2011 标点符号用法",
+      "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=22EA6D162E4110E752259661E1A0D0A8"
+    },
+    {
+      "name": "GB/T 15835-2011 出版物上数字用法",
+      "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F5DAC3377DA99C8D78AE66735B6359C7"
+    },
+    {
+      "name": "术语在线",
+      "url": "https://www.cnterm.cn/"
+    },
+    {
+      "name": "信息技术产品国家通用语言文字使用管理规定",
+      "url": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202301/t20230113_1039280.html"
+    }
+  ],
+  "approvedTerms": [
+    {
+      "term": "自适应学习",
+      "category": "education-technology",
+      "basis": "Mainland Simplified Chinese edtech term for adaptive learning."
+    },
+    {
+      "term": "自适应互动学习系统",
+      "category": "product-positioning",
+      "basis": "PedaNova product-family term in zh-Hans-CN."
+    },
+    {
+      "term": "教育科技",
+      "category": "business",
+      "basis": "Mainland business term for edtech."
+    },
+    {
+      "term": "学习分析",
+      "category": "education-technology",
+      "basis": "Mainland Simplified Chinese term for learning analytics."
+    },
+    {
+      "term": "教师端",
+      "category": "product-interface",
+      "basis": "Approved user-facing product term for teacher-side interface."
+    },
+    {
+      "term": "掌握度",
+      "category": "learning-assessment",
+      "basis": "Approved term for mastery level in learner analytics."
+    },
+    {
+      "term": "干预",
+      "category": "learning-support",
+      "basis": "Approved education and analytics term for intervention."
+    },
+    {
+      "term": "校外培训机构",
+      "category": "education-business",
+      "basis": "Preferred mainland education-business term over informal tutoring-center phrasing."
+    },
+    {
+      "term": "教育服务商",
+      "category": "business",
+      "basis": "Approved mainland business term for education providers."
+    },
+    {
+      "term": "自适应学习路径",
+      "category": "education-technology",
+      "basis": "Approved term for adaptive pathway messaging."
+    },
+    {
+      "term": "概念可视化",
+      "category": "education-technology",
+      "basis": "Approved term for concept visualization."
+    },
+    {
+      "term": "即时反馈",
+      "category": "education-technology",
+      "basis": "Approved term for instant feedback."
+    },
+    {
+      "term": "错题回顾",
+      "category": "learning-assessment",
+      "basis": "Approved term for mistake review."
+    },
+    {
+      "term": "游戏化",
+      "category": "education-technology",
+      "basis": "Approved Simplified Chinese term for gamification."
+    },
+    {
+      "term": "多学科",
+      "category": "education",
+      "basis": "Approved term for multi-subject expansion."
+    },
+    {
+      "term": "职业培训",
+      "category": "education-business",
+      "basis": "Approved term for professional training contexts."
+    },
+    {
+      "term": "概念验证",
+      "category": "product",
+      "basis": "Approved business/product term for proof of concept."
+    },
+    {
+      "term": "形成性反馈",
+      "category": "education",
+      "basis": "Approved education term for formative feedback."
+    },
+    {
+      "term": "探究式学习",
+      "category": "education",
+      "basis": "Approved education term for inquiry-based learning."
+    },
+    {
+      "term": "课程知识模型",
+      "category": "education-technology",
+      "basis": "Approved GAIS engine layer term."
+    },
+    {
+      "term": "自适应推荐引擎",
+      "category": "education-technology",
+      "basis": "Approved GAIS engine layer term."
+    },
+    {
+      "term": "学习活动",
+      "category": "education-technology",
+      "basis": "Approved learner data/activity term."
+    },
+    {
+      "term": "进度追踪",
+      "category": "learning-assessment",
+      "basis": "Approved product term for progress tracking."
+    },
+    {
+      "term": "学习者",
+      "category": "education",
+      "basis": "Approved inclusive term for learners."
+    },
+    {
+      "term": "教育伙伴",
+      "category": "business",
+      "basis": "Approved partnership term."
+    },
+    {
+      "term": "天使投资人",
+      "category": "business",
+      "basis": "Approved fundraising term."
+    },
+    {
+      "term": "教师培训",
+      "category": "education-business",
+      "basis": "Approved service term."
+    },
+    {
+      "term": "用户反馈",
+      "category": "product",
+      "basis": "Approved product-development term."
+    },
+    {
+      "term": "商业模式",
+      "category": "business",
+      "basis": "Approved business term."
+    },
+    {
+      "term": "免费增值",
+      "category": "business",
+      "basis": "Approved business-model term for freemium."
+    },
+    {
+      "term": "平台体系",
+      "category": "product-positioning",
+      "basis": "Approved product-family term."
+    },
+    {
+      "term": "产品家族",
+      "category": "product-positioning",
+      "basis": "Approved product-family term."
+    },
+    {
+      "term": "核心引擎",
+      "category": "product-positioning",
+      "basis": "Approved product architecture term."
+    }
+  ]
+}

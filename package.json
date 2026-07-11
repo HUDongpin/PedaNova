@@ -1,0 +1,38 @@
+{
+  "name": "pedanova-edtech-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The public website for PedaNova Ed-Tech and its adaptive interactive learning systems.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "audit:zh-hans": "node scripts/audit-zh-standard.mjs",
+    "audit:zh-hant": "node scripts/audit-zh-hant-standard.mjs",
+    "quality:audit": "npm run audit:zh-hans && npm run audit:zh-hant",
+    "check": "npm run type-check"
+  },
+  "dependencies": {
+    "@vercel/analytics": "2.0.1",
+    "lucide-react": "0.468.0",
+    "next": "15.5.18",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.18",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "autoprefixer": "10.5.0",
+    "postcss": "8.5.16",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "overrides": {
+    "postcss": "8.5.16"
+  }
+}

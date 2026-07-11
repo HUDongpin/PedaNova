@@ -1,0 +1,114 @@
+{
+  "locale": "zh-Hant-HK",
+  "description": "Taiwan-preferred, mainland-preferred, Simplified residue, punctuation, and context-specific replacements to flag in Hong Kong Traditional Chinese copy.",
+  "replacements": [
+    {
+      "source": "人工智慧",
+      "replacement": "人工智能",
+      "category": "regional",
+      "basis": "Hong Kong formal AI terminology commonly uses 人工智能."
+    },
+    {
+      "source": "軟體",
+      "replacement": "軟件",
+      "category": "regional",
+      "basis": "Hong Kong technology terminology prefers 軟件."
+    },
+    {
+      "source": "數位",
+      "replacement": "數碼",
+      "category": "regional",
+      "basis": "Hong Kong public-facing digital terminology generally uses 數碼."
+    },
+    {
+      "source": "數字化",
+      "replacement": "數碼化",
+      "category": "regional",
+      "basis": "Hong Kong public-facing business and government-style copy often uses 數碼化."
+    },
+    {
+      "source": "視頻",
+      "replacement": "影片",
+      "category": "regional",
+      "basis": "Hong Kong public-facing copy generally uses 影片."
+    },
+    {
+      "source": "計算機科學",
+      "replacement": "電腦科學",
+      "category": "regional",
+      "basis": "Hong Kong education and technology context prefers 電腦科學."
+    },
+    {
+      "source": "應用開發",
+      "replacement": "應用程式開發",
+      "category": "technology",
+      "basis": "Hong Kong software context prefers 應用程式開發."
+    },
+    {
+      "source": "個性化",
+      "replacement": "個人化",
+      "category": "regional",
+      "basis": "Hong Kong education and product copy commonly uses 個人化 for personalization."
+    },
+    {
+      "source": "郵箱",
+      "replacement": "電郵",
+      "category": "contact",
+      "basis": "Hong Kong contact-form label commonly uses 電郵."
+    },
+    {
+      "source": "聯繫",
+      "replacement": "聯絡",
+      "category": "regional",
+      "basis": "Hong Kong business Chinese generally uses 聯絡 for contact actions."
+    },
+    {
+      "source": "聯系",
+      "replacement": "聯絡",
+      "category": "simplified-residue",
+      "basis": "Use Hong Kong Traditional Chinese form and wording."
+    },
+    {
+      "source": "消息",
+      "replacement": "訊息",
+      "category": "contact",
+      "basis": "Use 訊息 for current contact-form message context."
+    },
+    {
+      "source": "信息",
+      "replacement": "訊息／資訊（按語境）",
+      "category": "context",
+      "basis": "Hong Kong copy should choose 訊息 for messages and 資訊 for information contexts."
+    },
+    {
+      "source": "質量",
+      "replacement": "質素／品質（按語境）",
+      "category": "context",
+      "basis": "Hong Kong formal copy generally avoids mainland-style 質量 for service/product quality."
+    },
+    {
+      "source": "项目",
+      "replacement": "項目",
+      "category": "simplified-residue",
+      "basis": "Use Traditional Chinese characters in zh-Hant-HK."
+    },
+    {
+      "source": "专案",
+      "replacement": "項目",
+      "category": "regional",
+      "basis": "Use Hong Kong business wording unless a software-development context specifically requires otherwise."
+    },
+    {
+      "source": "程式碼",
+      "replacement": "代碼",
+      "category": "context",
+      "basis": "Use only when referring to source code; current website copy does not need Taiwan-style 程式碼."
+    },
+    {
+      "source": "...",
+      "replacement": "……",
+      "category": "punctuation",
+      "basis": "Use Chinese ellipsis in Chinese UI copy."
+    }
+  ]
+}

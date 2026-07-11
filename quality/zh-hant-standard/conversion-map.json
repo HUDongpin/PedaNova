@@ -1,0 +1,369 @@
+{
+  "locale": "zh-Hant-HK",
+  "description": "Phrase-first Simplified-to-Traditional conversion map for PedaNova Hong Kong Traditional Chinese output. Phrase overrides capture Hong Kong terminology that is not a pure character conversion.",
+  "phrases": [
+    {
+      "source": "自适应互动学习系统",
+      "target": "自適應互動學習系統",
+      "basis": "PedaNova product-family term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "自适应推荐引擎",
+      "target": "自適應推薦引擎",
+      "basis": "Approved GAIS engine term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "自适应学习路径",
+      "target": "自適應學習路徑",
+      "basis": "Approved adaptive-learning term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "校外培训机构",
+      "target": "校外培訓機構",
+      "basis": "Formal education-business term retained in Traditional Chinese."
+    },
+    {
+      "source": "教育服务商",
+      "target": "教育服務商",
+      "basis": "Formal education-business provider term."
+    },
+    {
+      "source": "计算机科学",
+      "target": "電腦科學",
+      "basis": "Hong Kong education and technology context prefers 電腦科學 over 計算機科學."
+    },
+    {
+      "source": "应用开发",
+      "target": "應用程式開發",
+      "basis": "Hong Kong product/software context prefers 應用程式 for applications."
+    },
+    {
+      "source": "应用程序",
+      "target": "應用程式",
+      "basis": "Hong Kong software context prefers 應用程式."
+    },
+    {
+      "source": "人工智能",
+      "target": "人工智能",
+      "basis": "Hong Kong formal Chinese commonly uses 人工智能 rather than Taiwan-preferred 人工智慧."
+    },
+    {
+      "source": "自适应学习",
+      "target": "自適應學習",
+      "basis": "Approved adaptive-learning term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "学习分析",
+      "target": "學習分析",
+      "basis": "Approved learning analytics term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "学习活动",
+      "target": "學習活動",
+      "basis": "Approved learner activity term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "学习者",
+      "target": "學習者",
+      "basis": "Approved inclusive education term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "职业培训",
+      "target": "職業培訓",
+      "basis": "Approved formal training term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "合作伙伴",
+      "target": "合作夥伴",
+      "basis": "Hong Kong Traditional Chinese uses 夥伴 in this partnership sense."
+    },
+    {
+      "source": "教育伙伴",
+      "target": "教育夥伴",
+      "basis": "Hong Kong Traditional Chinese uses 夥伴 in this partnership sense."
+    },
+    {
+      "source": "联系我们",
+      "target": "聯絡我們",
+      "basis": "Hong Kong business Chinese generally uses 聯絡 for contact actions."
+    },
+    {
+      "source": "联系",
+      "target": "聯絡",
+      "basis": "Hong Kong business Chinese generally uses 聯絡 for contact actions."
+    },
+    {
+      "source": "发送信息",
+      "target": "發送訊息",
+      "basis": "Contact-form UI copy uses 訊息 for a message."
+    },
+    {
+      "source": "信息未能发送",
+      "target": "訊息未能發送",
+      "basis": "Contact-form UI copy uses 訊息 for a message."
+    },
+    {
+      "source": "视频学习",
+      "target": "影片學習",
+      "basis": "Hong Kong public-facing copy generally uses 影片 rather than 視頻."
+    },
+    {
+      "source": "视频",
+      "target": "影片",
+      "basis": "Hong Kong public-facing copy generally uses 影片 rather than 視頻."
+    },
+    {
+      "source": "数字化",
+      "target": "數碼化",
+      "basis": "Hong Kong public-sector and business copy often uses 數碼化 for digitization."
+    },
+    {
+      "source": "个性化",
+      "target": "個人化",
+      "basis": "Hong Kong education and product copy commonly uses 個人化 for personalization."
+    },
+    {
+      "source": "软件",
+      "target": "軟件",
+      "basis": "Hong Kong technology terminology prefers 軟件 over Taiwan-preferred 軟體."
+    },
+    {
+      "source": "邮箱",
+      "target": "電郵",
+      "basis": "Hong Kong contact-form label commonly uses 電郵."
+    },
+    {
+      "source": "信息",
+      "target": "訊息",
+      "basis": "PedaNova current UI context uses 訊息 for messages."
+    },
+    {
+      "source": "自适应",
+      "target": "自適應",
+      "basis": "Phrase-level conversion for the core adaptive-learning term."
+    },
+    {
+      "source": "互动",
+      "target": "互動",
+      "basis": "Standard Traditional Chinese conversion."
+    },
+    {
+      "source": "学习",
+      "target": "學習",
+      "basis": "Standard Traditional Chinese conversion."
+    },
+    {
+      "source": "游戏化",
+      "target": "遊戲化",
+      "basis": "Approved gamification term for Hong Kong Traditional Chinese."
+    },
+    {
+      "source": "游戏",
+      "target": "遊戲",
+      "basis": "Standard Traditional Chinese conversion."
+    },
+    {
+      "source": "伙伴",
+      "target": "夥伴",
+      "basis": "Hong Kong Traditional Chinese uses 夥伴 in this partnership sense."
+    },
+    {
+      "source": "词汇",
+      "target": "詞彙",
+      "basis": "Standard Traditional Chinese conversion."
+    },
+    {
+      "source": "上线",
+      "target": "上線",
+      "basis": "Standard Traditional Chinese conversion."
+    }
+  ],
+  "characters": {
+    "帮": "幫",
+    "报": "報",
+    "备": "備",
+    "变": "變",
+    "编": "編",
+    "标": "標",
+    "并": "並",
+    "参": "參",
+    "测": "測",
+    "层": "層",
+    "产": "產",
+    "场": "場",
+    "传": "傳",
+    "创": "創",
+    "纯": "純",
+    "词": "詞",
+    "从": "從",
+    "错": "錯",
+    "单": "單",
+    "导": "導",
+    "电": "電",
+    "调": "調",
+    "动": "動",
+    "读": "讀",
+    "断": "斷",
+    "队": "隊",
+    "对": "對",
+    "发": "發",
+    "访": "訪",
+    "费": "費",
+    "赋": "賦",
+    "负": "負",
+    "复": "複",
+    "个": "個",
+    "构": "構",
+    "顾": "顧",
+    "关": "關",
+    "观": "觀",
+    "惯": "慣",
+    "规": "規",
+    "国": "國",
+    "过": "過",
+    "号": "號",
+    "户": "戶",
+    "划": "劃",
+    "话": "話",
+    "欢": "歡",
+    "环": "環",
+    "汇": "彙",
+    "伙": "夥",
+    "机": "機",
+    "积": "積",
+    "级": "級",
+    "几": "幾",
+    "计": "計",
+    "际": "際",
+    "间": "間",
+    "减": "減",
+    "检": "檢",
+    "见": "見",
+    "荐": "薦",
+    "践": "踐",
+    "将": "將",
+    "奖": "獎",
+    "杰": "傑",
+    "节": "節",
+    "尽": "盡",
+    "谨": "謹",
+    "进": "進",
+    "经": "經",
+    "径": "徑",
+    "纠": "糾",
+    "据": "據",
+    "决": "決",
+    "开": "開",
+    "课": "課",
+    "馈": "饋",
+    "扩": "擴",
+    "类": "類",
+    "来": "來",
+    "离": "離",
+    "历": "歷",
+    "励": "勵",
+    "连": "連",
+    "联": "聯",
+    "练": "練",
+    "领": "領",
+    "络": "絡",
+    "论": "論",
+    "迈": "邁",
+    "们": "們",
+    "内": "內",
+    "办": "辦",
+    "拟": "擬",
+    "频": "頻",
+    "签": "簽",
+    "强": "強",
+    "请": "請",
+    "区": "區",
+    "驱": "驅",
+    "权": "權",
+    "确": "確",
+    "让": "讓",
+    "热": "熱",
+    "荣": "榮",
+    "软": "軟",
+    "设": "設",
+    "师": "師",
+    "时": "時",
+    "识": "識",
+    "实": "實",
+    "视": "視",
+    "试": "試",
+    "适": "適",
+    "释": "釋",
+    "兽": "獸",
+    "术": "術",
+    "数": "數",
+    "态": "態",
+    "谈": "談",
+    "题": "題",
+    "体": "體",
+    "统": "統",
+    "图": "圖",
+    "团": "團",
+    "脱": "脫",
+    "网": "網",
+    "为": "為",
+    "问": "問",
+    "务": "務",
+    "误": "誤",
+    "习": "習",
+    "戏": "戲",
+    "现": "現",
+    "线": "線",
+    "写": "寫",
+    "谢": "謝",
+    "续": "續",
+    "学": "學",
+    "训": "訓",
+    "亚": "亞",
+    "严": "嚴",
+    "验": "驗",
+    "业": "業",
+    "页": "頁",
+    "医": "醫",
+    "义": "義",
+    "议": "議",
+    "译": "譯",
+    "誉": "譽",
+    "应": "應",
+    "邮": "郵",
+    "于": "於",
+    "与": "與",
+    "语": "語",
+    "预": "預",
+    "愿": "願",
+    "阅": "閱",
+    "则": "則",
+    "责": "責",
+    "长": "長",
+    "这": "這",
+    "诊": "診",
+    "证": "證",
+    "职": "職",
+    "专": "專",
+    "织": "織",
+    "转": "轉",
+    "状": "狀",
+    "资": "資",
+    "综": "綜",
+    "种": "種",
+    "踪": "蹤",
+    "组": "組",
+    "陈": "陳",
+    "触": "觸",
+    "达": "達",
+    "担": "擔",
+    "辅": "輔",
+    "获": "獲",
+    "军": "軍",
+    "麦": "麥",
+    "逊": "遜",
+    "兴": "興",
+    "拥": "擁",
+    "伟": "偉"
+  }
+}

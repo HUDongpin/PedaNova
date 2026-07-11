@@ -1,0 +1,198 @@
+{
+  "locale": "zh-Hans-CN",
+  "description": "Non-mainland, variant, Traditional Chinese, punctuation, and context-specific replacements to flag in zh-Hans-CN copy.",
+  "replacements": [
+    {
+      "source": "自適應",
+      "replacement": "自适应",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "學習",
+      "replacement": "学习",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "學習者",
+      "replacement": "学习者",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "互動",
+      "replacement": "互动",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "系統",
+      "replacement": "系统",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "標準",
+      "replacement": "标准",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "術語",
+      "replacement": "术语",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "詞彙",
+      "replacement": "词汇",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "規劃",
+      "replacement": "规划",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "應用",
+      "replacement": "应用",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "軟件",
+      "replacement": "软件",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "軟體",
+      "replacement": "软件",
+      "category": "regional",
+      "basis": "Use mainland software terminology."
+    },
+    {
+      "source": "電腦",
+      "replacement": "计算机",
+      "category": "regional",
+      "basis": "Use mainland technology terminology."
+    },
+    {
+      "source": "伺服器",
+      "replacement": "服务器",
+      "category": "regional",
+      "basis": "Use mainland technology terminology."
+    },
+    {
+      "source": "雲端",
+      "replacement": "云端",
+      "category": "regional",
+      "basis": "Use mainland technology terminology."
+    },
+    {
+      "source": "資料",
+      "replacement": "数据",
+      "category": "regional",
+      "basis": "Use mainland technology terminology when referring to data."
+    },
+    {
+      "source": "數據",
+      "replacement": "数据",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "視頻",
+      "replacement": "视频",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "職場",
+      "replacement": "职场",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "聯繫",
+      "replacement": "联系",
+      "category": "variant",
+      "basis": "Use the standardized Simplified Chinese form."
+    },
+    {
+      "source": "聯系",
+      "replacement": "联系",
+      "category": "variant",
+      "basis": "Use the standardized Simplified Chinese form."
+    },
+    {
+      "source": "補習中心",
+      "replacement": "校外培训机构",
+      "category": "education-business",
+      "basis": "Prefer mainland education-business terminology."
+    },
+    {
+      "source": "补习中心",
+      "replacement": "校外培训机构",
+      "category": "education-business",
+      "basis": "Prefer mainland education-business terminology."
+    },
+    {
+      "source": "教培中心",
+      "replacement": "校外培训机构",
+      "category": "education-business",
+      "basis": "Prefer formal mainland education-business terminology."
+    },
+    {
+      "source": "電郵",
+      "replacement": "电子邮箱",
+      "category": "regional",
+      "basis": "Use mainland contact-form terminology."
+    },
+    {
+      "source": "專案",
+      "replacement": "项目",
+      "category": "regional",
+      "basis": "Use mainland business terminology."
+    },
+    {
+      "source": "項目",
+      "replacement": "项目",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "程式",
+      "replacement": "程序",
+      "category": "regional",
+      "basis": "Use mainland technology terminology."
+    },
+    {
+      "source": "訊息",
+      "replacement": "信息",
+      "category": "regional",
+      "basis": "Use mainland contact and product terminology."
+    },
+    {
+      "source": "夥伴",
+      "replacement": "伙伴",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "願景",
+      "replacement": "愿景",
+      "category": "traditional",
+      "basis": "Use Simplified Chinese for zh-Hans-CN."
+    },
+    {
+      "source": "...",
+      "replacement": "……",
+      "category": "punctuation",
+      "basis": "Use Chinese ellipsis in Chinese UI copy."
+    }
+  ]
+}
