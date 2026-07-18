@@ -40,7 +40,7 @@ export default function ContactPage() {
               setSubmitState("submitting");
 
               try {
-                const response = await fetch("/api/contact", {
+                const response = await fetch("/api/contact/", {
                   method: "POST",
                   headers: { Accept: "application/json" },
                   body: formData
