@@ -3,6 +3,21 @@
   "description": "Phrase-first Simplified-to-Traditional conversion map for PedaNova Hong Kong Traditional Chinese output. Phrase overrides capture Hong Kong terminology that is not a pure character conversion.",
   "phrases": [
     {
+      "source": "John Ramo 先生（独立董事）",
+      "target": "John Ramo 先生（獨立董事）",
+      "basis": "Profile-specific Traditional Chinese title for John Ramo's PedaNova team profile."
+    },
+    {
+      "source": "创业 · 美国合作网络 · 融资",
+      "target": "創業 · 美國合作網絡 · 融資",
+      "basis": "Profile-specific Traditional Chinese focus line for John Ramo's PedaNova team profile."
+    },
+    {
+      "source": "John Ramo 先生是一位成功的教育科技企业家，曾推动四家公司成功退出，其中包括一次在纳斯达克（NASDAQ）上市的首次公开募股（IPO）。他现任 Boulder Learning 首席执行官；该公司的 HELP Math 是一项屡获殊荣的在线数学干预项目，旨在支持英语学习者、有特殊教育需要的学生，以及其他需要额外帮助以掌握数学知识的学习者。一项关于 HELP Math 的随机对照研究被评定为符合美国教育部 What Works Clearinghouse 的证据标准（无保留意见）；研究发现，该项目带来了具有统计显著性的数学成绩提升。凭借 HELP Math 在美国 28 个州的覆盖范围，以及他与领先教育科技投资者建立的联系，Ramo 先生可以帮助培达新知与学区教育科技负责人和学校校长建立合作伙伴关系。",
+      "target": "John Ramo 先生是一位成功的教育科技企業家，曾推動四家公司成功退出，其中包括一次在納斯達克（NASDAQ）上市的首次公開募股（IPO）。他現任 Boulder Learning 首席執行官；該公司的 HELP Math 是一項屢獲殊榮的線上數學干預項目，旨在支援英語學習者、有特殊教育需要的學生，以及其他需要額外協助以掌握數學知識的學習者。一項關於 HELP Math 的隨機對照研究獲評為符合美國教育部 What Works Clearinghouse 的證據標準（無保留意見）；研究發現，該項目帶來了具有統計顯著性的數學成績提升。憑藉 HELP Math 在美國 28 個州的覆蓋範圍，以及他與領先教育科技投資者建立的聯絡，Ramo 先生可以幫助培達新知與學區教育科技負責人和學校校長建立合作夥伴關係。",
+      "basis": "Profile-specific Hong Kong Traditional Chinese copy for John Ramo's PedaNova team profile."
+    },
+    {
       "source": "自适应互动学习系统",
       "target": "自適應互動學習系統",
       "basis": "PedaNova product-family term for Hong Kong Traditional Chinese."

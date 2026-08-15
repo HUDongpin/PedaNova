@@ -28,6 +28,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="font-sans antialiased">
+        {/* Set theme + language on <html> before first paint to avoid a flash of the
+            wrong theme/lang for returning dark-mode or non-English visitors. Mirrors
+            the state initialization in ClientProviders. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var t=localStorage.getItem('pedanova-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}var l=localStorage.getItem('pedanova-language');var m={en:'en',zhHant:'zh-Hant',zh:'zh-Hans'};if(l&&m[l]){document.documentElement.lang=m[l];}}catch(e){}})();"
+          }}
+        />
         <ClientProviders>
           <div className="relative min-h-screen overflow-hidden bg-hero-mesh dark:bg-navy">
             <div className="pointer-events-none fixed inset-0 -z-10">

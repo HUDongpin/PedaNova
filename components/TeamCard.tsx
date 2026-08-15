@@ -8,7 +8,7 @@ function getPortraitCropClass(photo: string) {
   }
 
   if (photo.includes("dr-kang-xia-profile")) {
-    return "scale-[1.04] object-[center_18%]";
+    return "object-[center_18%]";
   }
 
   if (photo.includes("dr-wu-yajun-profile")) {
@@ -19,8 +19,12 @@ function getPortraitCropClass(photo: string) {
     return "object-[center_36%]";
   }
 
+  if (photo.includes("john-ramo-profile")) {
+    return "object-[center_18%]";
+  }
+
   if (photo.includes("yu-jianxing-profile")) {
-    return "scale-[1.04] object-[center_14%]";
+    return "object-[center_14%]";
   }
 
   if (photo.includes("professor-cai-zhiqiang")) {
@@ -43,7 +47,8 @@ export function TeamCard({
   link,
   linkLabel,
   secondaryLink,
-  secondaryLinkLabel
+  secondaryLinkLabel,
+  variant = "default"
 }: {
   name: string;
   role: string;
@@ -54,16 +59,48 @@ export function TeamCard({
   linkLabel?: string;
   secondaryLink?: string;
   secondaryLinkLabel?: string;
+  variant?: "default" | "team" | "advisor";
 }) {
+  const isTeamMember = variant === "team";
+  const usesLargeBio = variant === "team" || variant === "advisor";
+
   return (
     <GlassCard className="h-full rounded-[1.5rem] p-5 transition duration-300 hover:-translate-y-1 hover:shadow-glow sm:p-6">
-      <div className="relative mb-5 h-40 overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900 sm:h-44">
-        <Image src={photo} alt={`${name} portrait`} fill className={`object-cover ${getPortraitCropClass(photo)}`} sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw" />
+      <div
+        className={`relative mb-5 overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900 ${
+          isTeamMember ? "aspect-[4/3]" : "h-40 sm:h-44"
+        }`}
+      >
+        <Image
+          src={photo}
+          alt={`${name} portrait`}
+          fill
+          className={`object-cover ${getPortraitCropClass(photo)}`}
+          sizes={
+            isTeamMember
+              ? "(min-width: 1024px) 304px, (min-width: 640px) calc(100vw - 96px), calc(100vw - 72px)"
+              : "(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw"
+          }
+        />
       </div>
       <p className="text-[0.72rem] font-bold uppercase tracking-[0.18em] text-sky-600 dark:text-skybrand">{role}</p>
       <h3 className="mt-2 text-xl font-black text-slate-950 dark:text-white sm:text-[1.35rem]">{name}</h3>
-      <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{bio}</p>
-      {bioMore ? <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{bioMore}</p> : null}
+      <p
+        className={`mt-3 text-slate-600 dark:text-slate-300 ${
+          usesLargeBio ? "text-base leading-7" : "text-sm leading-6"
+        }`}
+      >
+        {bio}
+      </p>
+      {bioMore ? (
+        <p
+          className={`mt-3 text-slate-600 dark:text-slate-300 ${
+            usesLargeBio ? "text-base leading-7" : "text-sm leading-6"
+          }`}
+        >
+          {bioMore}
+        </p>
+      ) : null}
       {link && linkLabel ? (
         <a
           href={link}

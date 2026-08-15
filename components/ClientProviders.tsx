@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Language } from "@/lib/translations";
 
 type Theme = "light" | "dark";
@@ -52,7 +52,19 @@ export function ClientProviders({ children }: { children: React.ReactNode }) {
     window.localStorage.setItem("pedanova-language", language);
   }, [language]);
 
+  const isInitialThemeApply = useRef(true);
+
   useEffect(() => {
+    if (isInitialThemeApply.current) {
+      // The pre-hydration inline script in the root layout already set the correct
+      // `dark` class on <html> before first paint. On this first mount the theme
+      // state is still the default "light" (the stored value loads in the effect
+      // above), so applying it here would strip that class and risk a second flash.
+      // Skip once; every later theme change flows through normally.
+      isInitialThemeApply.current = false;
+      return;
+    }
+
     document.documentElement.classList.toggle("dark", theme === "dark");
     window.localStorage.setItem("pedanova-theme", theme);
   }, [theme]);

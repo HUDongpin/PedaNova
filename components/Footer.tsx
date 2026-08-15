@@ -106,7 +106,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-slate-200/60 py-5 text-center text-xs text-slate-500 dark:border-slate-800/80 dark:text-slate-400">
-        © {new Date().getFullYear()} {t.common.company}. GAIS (General Adaptive Interactive Systems) · MAIS (Mathematic Adaptive Interactive Systems)
+        © {new Date().getFullYear()} {t.common.company}. GAIS (General Adaptive Interactive System) · MAIS (Mathematics Adaptive Interactive System)
       </div>
     </footer>
   );

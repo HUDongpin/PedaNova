@@ -71,9 +71,10 @@ function splitFounderBio(bio: string, language: Language) {
     .map((sentence) => sentence.trim())
     .filter(Boolean)
     .map((sentence) => `${sentence.replaceAll("__DOT__", ".")}${delimiter}`);
-  const researchSentenceIndex = sentences.findIndex((sentence) =>
-    sentence.includes("publishes research papers in top 10 journals") || sentence.includes("Web of Science 教育与教育研究领域排名前 10")
-  );
+  // Anchor on "Web of Science" — a brand token that is identical across English,
+  // Simplified, and Traditional copy (the Simplified→Traditional converter would
+  // otherwise mangle a hardcoded Chinese anchor, e.g. 教育与教育研究 → 教育與教育研究).
+  const researchSentenceIndex = sentences.findIndex((sentence) => sentence.includes("Web of Science"));
   const splitIndex = researchSentenceIndex > 0 ? researchSentenceIndex : Math.max(1, Math.ceil(sentences.length / 2));
 
   return [sentences.slice(0, splitIndex).join(" "), sentences.slice(splitIndex).join(" ")].filter(Boolean);
@@ -117,9 +118,9 @@ export default function TeamPage() {
             <div className="grid gap-6">
               <p className="text-xl leading-9 text-slate-700 dark:text-slate-300">{founderIntro}</p>
               <div className="grid gap-3 sm:grid-cols-3">
-                <FounderLinkCard href="https://www.pedanova.tech" label={t.about.personalWebsite} variant="personal" />
+                <FounderLinkCard href="https://www.hudongpin.com" label={t.about.personalWebsite} variant="personal" />
                 <FounderLinkCard href="https://scholar.google.com/citations?user=hfzI-YMAAAAJ&hl=en" label={t.about.scholar} variant="scholar" />
-                <FounderLinkCard href="https://www.linkedin.com/feed/" label={t.about.linkedin} variant="linkedin" />
+                <FounderLinkCard href="https://www.linkedin.com/in/dr-peter-dongpin-hu-30827588/" label={t.about.linkedin} variant="linkedin" />
               </div>
             </div>
             <div className="grid gap-6">
@@ -142,7 +143,7 @@ export default function TeamPage() {
         <SectionHeading eyebrow={t.about.teamEyebrow} title={t.about.teamTitle} align="center" />
         <div className="grid gap-5 lg:grid-cols-3">
           {t.about.team.map((member) => (
-            <TeamCard key={member.name} {...member} />
+            <TeamCard key={member.name} {...member} variant="team" />
           ))}
         </div>
       </section>
@@ -151,7 +152,7 @@ export default function TeamPage() {
         <SectionHeading eyebrow={t.about.advisorsEyebrow} title={t.about.advisorsTitle} align="center" />
         <div className="grid gap-5 lg:grid-cols-3">
           {t.about.advisors.map((advisor) => (
-            <TeamCard key={advisor.name} {...advisor} />
+            <TeamCard key={advisor.name} {...advisor} variant="advisor" />
           ))}
         </div>
       </section>

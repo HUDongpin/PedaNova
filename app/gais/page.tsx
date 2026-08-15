@@ -103,7 +103,9 @@ export default function GaisPage() {
                 const productCardContent = (
                   <>
                     <div className="flex min-w-0 items-center gap-3">
-                      <Image src={logo.src} alt={logo.alt} width={96} height={96} className="h-14 w-14 shrink-0 rounded-[1rem] object-contain shadow-sm" />
+                      {logo ? (
+                        <Image src={logo.src} alt={logo.alt} width={96} height={96} className="h-14 w-14 shrink-0 rounded-[1rem] object-contain shadow-sm" />
+                      ) : null}
                       <div className="min-w-0">
                         <p className="text-2xl font-black leading-none text-slate-950 dark:text-white">{product.name}</p>
                         <p className="mt-2 whitespace-pre-line text-sm font-bold leading-6 text-slate-600 dark:text-slate-300">{product.full}</p>
