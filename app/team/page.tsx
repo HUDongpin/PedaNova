@@ -143,7 +143,7 @@ export default function TeamPage() {
         <SectionHeading eyebrow={t.about.teamEyebrow} title={t.about.teamTitle} align="center" />
         <div className="grid gap-5 lg:grid-cols-3">
           {t.about.team.map((member) => (
-            <TeamCard key={member.name} {...member} />
+            <TeamCard key={member.name} {...member} variant="team" />
           ))}
         </div>
       </section>
@@ -152,7 +152,7 @@ export default function TeamPage() {
         <SectionHeading eyebrow={t.about.advisorsEyebrow} title={t.about.advisorsTitle} align="center" />
         <div className="grid gap-5 lg:grid-cols-3">
           {t.about.advisors.map((advisor) => (
-            <TeamCard key={advisor.name} {...advisor} />
+            <TeamCard key={advisor.name} {...advisor} variant="advisor" />
           ))}
         </div>
       </section>

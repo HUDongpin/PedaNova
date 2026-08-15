@@ -104,7 +104,6 @@ const en = {
       heroCallout: "From the TRUST-MAIS adaptive engine to school pilots and cross-border collaboration, PedaNova is moving research-informed design into real learning environments.",
       metrics: [
         { value: "TRUST-MAIS", label: "adaptive engine under development" },
-        { value: "Shenzhen", label: "branch base in Futian District" },
         { value: "Global", label: "school and district partnerships expanding" }
       ],
       spotlightEyebrow: "Current focus",
@@ -119,13 +118,6 @@ const en = {
           title: "TRUST-MAIS adaptive engine development",
           location: "PedaNova core technology",
           summary: "Dr. Peter HU is advancing TRUST-MAIS as the intelligence layer behind MAIS, connecting adaptive recommendation, feedback, mistake review, and learning analytics."
-        },
-        {
-          category: "Company growth",
-          date: "June 2026",
-          title: "Shenzhen branch in Futian District",
-          location: "Shenzhen, China",
-          summary: "PedaNova is establishing a Shenzhen branch in Futian District. Shenzhen is a major technology innovation center in China, often called China's Silicon Valley."
         },
         {
           category: "Research collaboration",
@@ -188,22 +180,28 @@ const en = {
       teamTitle: "Research-informed pedagogy, mathematics education, special education, psychology, and application development",
       team: [
         {
-          name: "Dr. CAO Yuan",
-          role: "Pedagogy · Research & Entrepreneurship",
-          photo: "/assets/dr-cao-yuan-profile.jpg",
-          bio: "Dr. CAO Yuan contributes pedagogical expertise, entrepreneurial spirit, and cross-border research and startup experience in Hong Kong and France, helping PedaNova connect evidence-based learning design with product and market execution. Dr. CAO received her PhD in Chinese Education from the Education University of Hong Kong."
-        },
-        {
           name: "Dr. Phoebe, KANG Xia (Chief Scientific Officer, CSO)",
           role: "Mathematics Education",
           photo: "/assets/dr-kang-xia-profile.jpg",
-          bio: "Dr. Phoebe, KANG Xia brings mathematics education expertise, teaching experience, and practical knowledge of how students misunderstand functions, algebra, geometry, and problem solving. Her perspective shapes visualization, practice design, and mistake review. Dr. KANG received her PhD in Mathematics Education from the University of Hong Kong."
+          bio: "Dr. Phoebe, KANG Xia brings mathematics education expertise, teaching experience, and practical knowledge of how students misunderstand functions, algebra, geometry, and problem solving. Her perspective shapes visualization, practice design, and mistake review. Dr. KANG received her PhD in Mathematics Education from the University of Hong Kong. She is a leading expert in technology-enhanced mathematics learning."
         },
         {
           name: "Mr. Scott Baird (Co-Founder & CCO)",
           role: "US Curriculum · US Networks ·  Special Education",
           photo: "/assets/scott-baird.png",
           bio: "Mr. Scott Baird is a licensed senior special educator and a U.S. curriculum expert. He holds licensure in Special Education, Reading, and Dyslexia, and a Master’s degree in Education specializing in dyslexia. With strong networks across several U.S. school districts and expertise in adaptive, student-centered learning, he helps PedaNova build partnerships with school principals and design inclusive, evidence-based systems that personalize learning and support students with diverse learning needs."
+        },
+        {
+          name: "Mr. John Ramo (Independent Board Director)",
+          role: "Entrepreneurship · US Networks · Funding",
+          photo: "/assets/john-ramo-profile.png",
+          bio: "Mr. John Ramo is a successful education technology entrepreneur with four company exits, including an IPO on the NASDAQ. He is the CEO of Boulder Learning, whose HELP Math program is a multi-award-winning online mathematics intervention designed for English learners, students with special educational needs, and other learners who need additional support to achieve mathematics mastery. A randomized controlled study of HELP Math met the U.S. Department of Education’s What Works Clearinghouse evidence standards without reservations and found statistically significant gains in mathematics achievement. Drawing on HELP Math’s reach across 28 U.S. states and his relationships with leading education technology investors, Mr. Ramo can help PedaNova build partnerships with district educational technology leaders and school principals."
+        },
+        {
+          name: "Dr. CAO Yuan",
+          role: "Pedagogy · Research & Entrepreneurship",
+          photo: "/assets/dr-cao-yuan-profile.jpg",
+          bio: "Dr. CAO Yuan contributes pedagogical expertise, entrepreneurial spirit, and cross-border research and startup experience in Hong Kong and France, helping PedaNova connect evidence-based learning design with product and market execution. Dr. CAO received her PhD in Chinese Education from the Education University of Hong Kong. She is the designer and co-developer of CAIS, a Chinese Adaptive Interactive System."
         },
         {
           name: "Mr. Ludwig YU Jianxing",
@@ -430,7 +428,6 @@ const zh = {
       heroCallout: "从 TRUST-MAIS 自适应引擎研发，到学校试点与跨区域合作，培达新知正把研究型设计推进到真实学习场景。",
       metrics: [
         { value: "TRUST-MAIS", label: "正在开发的自适应引擎" },
-        { value: "深圳", label: "位于福田区的分公司基地" },
         { value: "全球", label: "学校与学区合作持续拓展" }
       ],
       spotlightEyebrow: "当前重点",
@@ -445,13 +442,6 @@ const zh = {
           title: "TRUST-MAIS 自适应引擎开发",
           location: "培达新知核心技术",
           summary: "胡冬品博士正在推进 TRUST-MAIS 作为 MAIS 背后的智能层，连接自适应推荐、反馈、错题回顾和学习分析。"
-        },
-        {
-          category: "公司发展",
-          date: "2026年6月",
-          title: "深圳福田区分公司",
-          location: "中国深圳",
-          summary: "培达新知正在深圳福田区成立分公司。深圳是中国的重要科技创新中心，常被称为“中国硅谷”。"
         },
         {
           category: "科研合作",
@@ -514,22 +504,28 @@ const zh = {
       teamTitle: "研究型教学法、数学教育、特殊教育、心理学与应用开发",
       team: [
         {
-          name: "曹苑博士",
-          role: "教学法 · 研究与创业",
-          photo: "/assets/dr-cao-yuan-profile.jpg",
-          bio: "曹苑具备教学法专业能力、企业家精神以及香港和法国的跨地区研究与创业经验，帮助培达新知将循证学习设计与产品和市场落地连接起来。曹苑博士于香港教育大学获得中文教育博士学位。"
-        },
-        {
           name: "康霞博士（首席科学官，CSO）",
           role: "数学教育",
           photo: "/assets/dr-kang-xia-profile.jpg",
-          bio: "康霞具有数学教育、教学实践以及学生在函数、代数、几何和问题解决中常见误解的实践知识。她的经验塑造了可视化、练习设计和错题回顾机制。康霞博士于香港大学获得数学教育博士学位。"
+          bio: "康霞具有数学教育、教学实践以及学生在函数、代数、几何和问题解决中常见误解的实践知识。她的经验塑造了可视化、练习设计和错题回顾机制。康霞博士于香港大学获得数学教育博士学位。她是技术增强型数学学习领域的领先专家。"
         },
         {
           name: "Scott Baird 先生（联合创始人兼 CCO）",
           role: "美国课程 · 特殊教育 · 阅读与读写障碍支持",
           photo: "/assets/scott-baird.png",
           bio: "Scott Baird 先生是一位持证资深特殊教育教师，也是一位美国课程专家。他持有特殊教育、阅读和读写障碍教学资格，并拥有教育学硕士学位，专业方向为读写障碍支持。凭借自适应、以学生为中心的学习专业经验，以及 Scottish Rite for Children 的 Take Flight 专项培训，他帮助培达新知设计更具包容性且以证据为基础的系统，以实现个性化学习，并支持有读写障碍、阅读困难和多样化学习需求的学生。"
+        },
+        {
+          name: "John Ramo 先生（独立董事）",
+          role: "创业 · 美国合作网络 · 融资",
+          photo: "/assets/john-ramo-profile.png",
+          bio: "John Ramo 先生是一位成功的教育科技企业家，曾推动四家公司成功退出，其中包括一次在纳斯达克（NASDAQ）上市的首次公开募股（IPO）。他现任 Boulder Learning 首席执行官；该公司的 HELP Math 是一项屡获殊荣的在线数学干预项目，旨在支持英语学习者、有特殊教育需要的学生，以及其他需要额外帮助以掌握数学知识的学习者。一项关于 HELP Math 的随机对照研究被评定为符合美国教育部 What Works Clearinghouse 的证据标准（无保留意见）；研究发现，该项目带来了具有统计显著性的数学成绩提升。凭借 HELP Math 在美国 28 个州的覆盖范围，以及他与领先教育科技投资者建立的联系，Ramo 先生可以帮助培达新知与学区教育科技负责人和学校校长建立合作伙伴关系。"
+        },
+        {
+          name: "曹苑博士",
+          role: "教学法 · 研究与创业",
+          photo: "/assets/dr-cao-yuan-profile.jpg",
+          bio: "曹苑具备教学法专业能力、企业家精神以及香港和法国的跨地区研究与创业经验，帮助培达新知将循证学习设计与产品和市场落地连接起来。曹苑博士于香港教育大学获得中文教育博士学位。她是中文自适应互动系统 CAIS 的设计者和共同开发者。"
         },
         {
           name: "余健星先生",
